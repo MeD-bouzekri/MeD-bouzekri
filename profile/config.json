@@ -1,0 +1,85 @@
+{
+  "_notes": [
+    "This is the only file to edit. Then run: npm run render (or push and let the workflow do it).",
+    "{username} anywhere below is replaced with your username.",
+    "name: up to 8 letters, drawn in a 5x7 pixel font.",
+    "about: newest first. Each line gets a short hash made from its text and date.",
+    "stack: up to 16. Use a plain name, or {\"name\": \"...\", \"icon\": \"slug\"} with a simple-icons slug, or \"line:code\", \"line:mail\", \"line:globe\", \"line:terminal\", \"line:box\", \"line:link\", \"line:spark\" for a drawn icon.",
+    "photo.crop: null for automatic, or {\"x\": 0.5, \"y\": 0.4, \"size\": 0.6} (face centre and square size, as shares of the photo).",
+    "photo.background: \"auto\" removes a plain background, \"green\" removes plants or a green screen, \"keep\" keeps it, or a hex colour to remove.",
+    "theme.accent: one colour; every shade in both modes is built from it. theme.light / theme.dark can override any single colour, e.g. {\"card\": \"#FFFFFF\"}."
+  ],
+  "username": "MeD-bouzekri",
+  "name": "MOHAMED",
+  "role": "AI Engineer building multi-agent systems",
+  "location": "Algeria",
+  "photo": {
+    "file": "profile/about.jpg",
+    "crop": { "x": 0.5, "y": 0.36, "size": 0.52 },
+    "background": "green"
+  },
+  "about": [
+    { "message": "feat: orchestra, a multi-agent ops console", "date": "Nov 2026" },
+    { "message": "feat: LangGraph orchestrator with a human veto", "date": "Jun 2026" },
+    { "message": "ship: E-parking operator dashboard with Team NCS", "date": "Sep 2025" },
+    { "message": "init: first project, SDL2 in C", "date": "Jan 2024" }
+  ],
+  "stack": [
+    "Python",
+    "TypeScript",
+    "JavaScript",
+    "C",
+    "LangGraph",
+    "FastAPI",
+    "YOLO",
+    "Next.js",
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "Keycloak",
+    "Git",
+    { "name": "SDL2", "icon": "line:box" }
+  ],
+  "projects": [
+    {
+      "name": "orchestra",
+      "url": "https://github.com/{username}/orchestra",
+      "description": "Multi-agent orchestration console to submit, monitor and audit compliance-bound enterprise workflows.",
+      "language": "TypeScript",
+      "tags": ["nextjs", "multi-agent", "keycloak"]
+    },
+    {
+      "name": "AOT-backend-AI",
+      "url": "https://github.com/{username}/AOT-backend-AI",
+      "description": "Assembles AI agent teams on the fly, with policy-as-code governance and a human veto.",
+      "language": "Python",
+      "tags": ["langgraph", "ai-agents", "governance"]
+    },
+    {
+      "name": "E-park-admin",
+      "url": "https://github.com/{username}/E-park-admin",
+      "description": "Operator dashboard for E-parking, a smart parking system with a driver app and YOLOv8 plate reading.",
+      "language": "JavaScript",
+      "tags": ["react", "express", "mongodb"]
+    },
+    {
+      "name": "SDL_PROJECT",
+      "url": "https://github.com/{username}/SDL_PROJECT",
+      "description": "Starter examples for SDL2 in C: graphics, audio, keyboard and mouse input.",
+      "language": "C",
+      "tags": ["sdl2", "graphics"]
+    }
+  ],
+  "links": [
+    { "label": "Portfolio", "url": "https://mohamed-bouzekri.vercel.app", "icon": "line:globe" },
+    { "label": "GitHub", "url": "https://github.com/{username}", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-bouzekri-4527a2293", "icon": "line:linkedin" }
+  ],
+  "theme": {
+    "accent": "#3E6EEE",
+    "light": {},
+    "dark": {}
+  }
+}
